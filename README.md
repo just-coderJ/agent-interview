@@ -6,7 +6,7 @@
 
 ## 使用方式
 
-- 只背「口述版」，考前扫「一句话骨架」；
+- 只背「口述版」，面试前扫「一句话骨架」；
 - 「追问速查」不用背，理解后用来接面试官的追问；
 - 每题附原文链接，需要展开时回查。
 
@@ -26,6 +26,6 @@
 
 ## 题目索引
 
-| # | 题目 | 标签 | 原文 |
+| # | 题目 | 标签 | 参考原文（小林面试笔记） |
 | --- | --- | --- | --- |
-| 01 | [什么是 RAG？完整工作流程](questions/01-what-is-rag.md) | RAG、工程选型 | [第 1 篇](https://xiaolinnote.com/ai/rag/1_whatisrag.html)、[第 2 篇](https://xiaolinnote.com/ai/rag/2_rag_problems.html)、[第 3 篇](https://xiaolinnote.com/ai/rag/3_rag_vs_finetune.html)（增量已合并） |
+| 01 | [什么是 RAG？完整工作流程](questions/01-what-is-rag.md) | RAG、工程选型 | [1. 什么是 RAG？](https://xiaolinnote.com/ai/rag/1_whatisrag.html)<br>[2. RAG 主要解决什么问题？](https://xiaolinnote.com/ai/rag/2_rag_problems.html)<br>[3. RAG vs 微调](https://xiaolinnote.com/ai/rag/3_rag_vs_finetune.html)（后两篇增量已合并） |
