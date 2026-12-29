@@ -1,7 +1,7 @@
 # 01. 什么是 RAG？完整工作流程
 
 > 原题来源：[小林面试笔记 · 1. 什么是 RAG？](https://xiaolinnote.com/ai/rag/1_whatisrag.html)
-> 延伸阅读：[2. 大模型的 RAG 主要用来解决什么问题？](https://xiaolinnote.com/ai/rag/2_rag_problems.html)、[3. 相比直接微调 LLM，RAG 解决了什么问题？](https://xiaolinnote.com/ai/rag/3_rag_vs_finetune.html)（增量已并入本文，不单独成篇）
+> 延伸阅读：[2. 大模型的 RAG 主要用来解决什么问题？](https://xiaolinnote.com/ai/rag/2_rag_problems.html)、[3. 相比直接微调 LLM，RAG 解决了什么问题？](https://xiaolinnote.com/ai/rag/3_rag_vs_finetune.html)（增量已并入本文，不单独成篇）；在线链路逐环节细节见 [08. 用户提问后，RAG 在线链路怎么走？](08-online-workflow.md)
 > 背诵目标：1 分钟口述，覆盖全部核心得分点。
 
 ## 口述版（背这段）
