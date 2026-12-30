@@ -31,6 +31,7 @@
 | 01 | [什么是 RAG？完整工作流程](questions/01-what-is-rag.md) | RAG、工程选型 | [1. 什么是 RAG？](https://xiaolinnote.com/ai/rag/1_whatisrag.html)<br>[2. RAG 主要解决什么问题？](https://xiaolinnote.com/ai/rag/2_rag_problems.html)<br>[3. RAG vs 微调](https://xiaolinnote.com/ai/rag/3_rag_vs_finetune.html)（后两篇增量已合并） |
 | 02 | [RAG 文档怎么存？Chunking 策略](questions/02-chunking.md) | RAG | [4. RAG 中的文档是怎么存的？](https://xiaolinnote.com/ai/rag/4_chunking.html) |
 | 03 | [怎么规避语义被切割掉的问题？](questions/03-semantic-cuts.md) | RAG | [5. 怎么规避语义被切割掉的问题？](https://xiaolinnote.com/ai/rag/5_semantic_cuts.html) |
+| 04 | [向量检索和关键词检索的区别？](questions/04-retrieval-types.md) | RAG、检索 | [11. 向量检索和关键词检索的区别？](https://xiaolinnote.com/ai/rag/11_retrieval_types.html) |
 | 04 | [Embedding 是什么？怎么选、怎么评估？](questions/04-embedding-selection.md) | RAG、Embedding | [6. 在 RAG 中 Embedding 究竟是什么？如何选择和评估一个 Embedding 模型？](https://xiaolinnote.com/ai/rag/6_embedding.html) |
 | 05 | [Embedding 算法有哪几代演进？](questions/05-embedding-algos.md) | RAG、Embedding | [7. Embedding 有哪几种算法你了解过吗？](https://xiaolinnote.com/ai/rag/7_embedding_algos.html) |
 | 06 | [什么是向量数据库？怎么做对比选型？](questions/06-vector-db.md) | RAG、向量数据库 | [8. 什么是向量数据库？有没有做过向量数据库的对比选型？](https://xiaolinnote.com/ai/rag/8_vectordb.html) |
