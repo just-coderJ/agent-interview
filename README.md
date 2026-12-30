@@ -37,3 +37,15 @@
 | 07 | [向量数据库实战：数据量级、性能指标与瓶颈排查](questions/07-vectordb-practice.md) | RAG、向量数据库、性能 | [9. 讲讲你用的向量数据库？数据量级是多大？性能如何？遇到过性能瓶颈吗？](https://xiaolinnote.com/ai/rag/9_vectordb_practice.html) |
 | 08 | [用户提问后，RAG 在线链路怎么走？](questions/08-online-workflow.md) | RAG、在线流程 | [10. 你使用 RAG 给大模型一个输入，系统是怎样的工作流程？](https://xiaolinnote.com/ai/rag/10_online_workflow.html) |
 | 09 | [向量检索和关键词检索的区别？](questions/09-retrieval-types.md) | RAG、检索 | [11. 向量检索和关键词检索的区别？](https://xiaolinnote.com/ai/rag/11_retrieval_types.html) |
+| 10 | [如何润色用户的 Query？](questions/10-query-rewrite.md) | RAG、查询优化 | [12. 如何润色用户的 Query（Query Rewrite）？](https://xiaolinnote.com/ai/rag/12_query_rewrite.html) |
+| 11 | [什么是多路召回？具体怎么做？](questions/11-multi-retrieval.md) | RAG、检索 | [13. 什么是多路召回？具体怎么做？](https://xiaolinnote.com/ai/rag/13_multi_retrieval.html) |
+| 12 | [RAG 检索优化策略有哪些？](questions/12-retrieval-optimization.md) | RAG、检索 | [14. RAG 检索优化策略有哪些？](https://xiaolinnote.com/ai/rag/14_retrieval_opt.html) |
+| 13 | [了解哪些更复杂的 RAG 范式？](questions/13-advanced-paradigms.md) | RAG、范式 | [15. 了解哪些更复杂的 RAG 范式？](https://xiaolinnote.com/ai/rag/15_advanced_paradigms.html) |
+| 14 | [什么场景下用图数据库增强向量检索？](questions/14-graph-db.md) | RAG、图数据库 | [16. 在什么场景下，你会选择使用图数据库来增强传统的向量检索？](https://xiaolinnote.com/ai/rag/16_graph_db.html) |
+| 15 | [如何规避 RAG 系统中大模型的幻觉？](questions/15-hallucination.md) | RAG、幻觉 | [17. 如何规避 RAG 系统中大模型的幻觉？](https://xiaolinnote.com/ai/rag/17_hallucination.html) |
+| 16 | [怎么量化你的 RAG 效果？](questions/16-evaluation.md) | RAG、评估 | [18. 怎么量化你的 RAG 效果？](https://xiaolinnote.com/ai/rag/18_evaluation.html) |
+| 17 | [RAG 知识库如何实现动态与持续更新？](questions/17-dynamic-update.md) | RAG、工程化 | [19. RAG 知识库如何实现动态与持续更新？](https://xiaolinnote.com/ai/rag/19_dynamic_update.html) |
+| 18 | [实际落地中，RAG 最难的地方是哪里？](questions/18-hardest-parts.md) | RAG、工程化 | [20. 在实际落地中，你觉得 RAG 最难的地方是哪里？](https://xiaolinnote.com/ai/rag/20_hardest_parts.html) |
+| 19 | [不同来源文档发生知识冲突时信谁？](questions/19-knowledge-conflict.md) | RAG、知识治理 | [21. 不同来源的文档发生知识冲突时，RAG 应该信谁？](https://xiaolinnote.com/ai/rag/21_knowledge_conflict.html) |
+| 20 | [上下文窗口很大时为什么还需要 RAG？](questions/20-rag-long-context.md) | RAG、长上下文 | [22. 上下文窗口很大时为什么还需要 RAG？](https://xiaolinnote.com/ai/rag/22_rag_long_context.html) |
+| 21 | [RAG 与 Agent 自主文件检索如何选型？](questions/21-rag-vs-file-search.md) | RAG、Agent、选型 | [23. RAG 与 Agent 自主文件检索应该如何选型？](https://xiaolinnote.com/ai/rag/23_rag_vs_file_search.html) |
